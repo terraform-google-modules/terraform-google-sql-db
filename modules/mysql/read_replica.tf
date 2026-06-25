@@ -122,6 +122,7 @@ resource "google_sql_database_instance" "replicas" {
     data_disk_provisioned_throughput = each.value.data_disk_provisioned_throughput != null ? each.value.data_disk_provisioned_throughput : (each.value.disk_type == null || each.value.disk_type == "HYPERDISK_BALANCED" ? var.data_disk_provisioned_throughput : null)
     pricing_plan                     = "PER_USE"
     user_labels                      = lookup(each.value, "user_labels", var.user_labels)
+    data_api_access                  = each.value.data_api_access != null ? each.value.data_api_access : var.data_api_access
 
     dynamic "connection_pool_config" {
       for_each = each.value.connection_pool_config != null ? [each.value.connection_pool_config] : []
