@@ -55,6 +55,7 @@ module "mysql-db" {
 | connection\_pool\_config | Manager connection pooling configuration | <pre>object({<br>    enabled = optional(bool, false)<br>    flags = optional(list(object({<br>      name  = string<br>      value = string<br>    })), [])<br>  })</pre> | `null` | no |
 | connector\_enforcement | Enforce that clients use the connector library | `bool` | `false` | no |
 | create\_timeout | The optional timout that is applied to limit long database creates. | `string` | `"30m"` | no |
+| data\_api\_access | Whether the Cloud SQL Data API (ExecuteSql) can connect to the instance, ALLOW_DATA_API or DISALLOW_DATA_API. Leave null to keep the provider default, which disallows it. | `string` | `null` | no |
 | data\_cache\_enabled | Whether data cache is enabled for the instance. Defaults to false. Feature is only available for ENTERPRISE\_PLUS tier and supported database\_versions | `bool` | `false` | no |
 | data\_disk\_provisioned\_iops | Provisioned number of I/O operations per second for the data disk. Only used for HYPERDISK\_BALANCED. | `number` | `null` | no |
 | data\_disk\_provisioned\_throughput | Provisioned throughput measured in MiB per second for the data disk. Only used for HYPERDISK\_BALANCED. | `number` | `null` | no |

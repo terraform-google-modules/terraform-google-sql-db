@@ -193,6 +193,7 @@ resource "google_sql_database_instance" "default" {
     data_disk_provisioned_iops       = var.data_disk_provisioned_iops
     data_disk_provisioned_throughput = var.data_disk_provisioned_throughput
     pricing_plan                     = var.pricing_plan
+    data_api_access                  = var.data_api_access
 
     dynamic "connection_pool_config" {
       for_each = var.connection_pool_config != null ? [var.connection_pool_config] : []

@@ -130,6 +130,10 @@ spec:
         name:
           name: name
           title: Name
+        data_api_access:
+          name: data_api_access
+          title: Data API Access
+          level: 2
         pricing_plan:
           name: pricing_plan
           title: Pricing Plan

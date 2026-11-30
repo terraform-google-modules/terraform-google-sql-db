@@ -42,6 +42,7 @@ module "safer_mysql" {
   data_disk_provisioned_iops       = var.data_disk_provisioned_iops
   data_disk_provisioned_throughput = var.data_disk_provisioned_throughput
   pricing_plan                     = var.pricing_plan
+  data_api_access                  = var.data_api_access
   maintenance_window_day           = var.maintenance_window_day
   maintenance_window_hour          = var.maintenance_window_hour
   maintenance_window_update_track  = var.maintenance_window_update_track

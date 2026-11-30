@@ -262,6 +262,16 @@ variable "data_disk_provisioned_throughput" {
   }
 }
 
+variable "data_api_access" {
+  description = "Whether the Cloud SQL Data API (ExecuteSql) can connect to the instance, ALLOW_DATA_API or DISALLOW_DATA_API. Leave null to keep the provider default, which disallows it."
+  type        = string
+  default     = null
+  validation {
+    condition     = var.data_api_access == null ? true : contains(["ALLOW_DATA_API", "DISALLOW_DATA_API"], var.data_api_access)
+    error_message = "data_api_access must be ALLOW_DATA_API or DISALLOW_DATA_API when set."
+  }
+}
+
 variable "pricing_plan" {
   description = "The pricing plan for the Cloud SQL instance."
   type        = string

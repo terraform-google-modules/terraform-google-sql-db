@@ -390,6 +390,10 @@ spec:
                   value: COMPLEXITY_DEFAULT
                 - label: COMPLEXITY_UNSPECIFIED
                   value: COMPLEXITY_UNSPECIFIED
+        data_api_access:
+          name: data_api_access
+          title: Data API Access
+          level: 2
         pricing_plan:
           name: pricing_plan
           title: Pricing Plan

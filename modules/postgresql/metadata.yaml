@@ -222,6 +222,9 @@ spec:
       - name: data_disk_provisioned_throughput
         description: Provisioned throughput measured in MiB per second for the data disk. Only used for HYPERDISK_BALANCED.
         varType: number
+      - name: data_api_access
+        description: Whether the Cloud SQL Data API (ExecuteSql) can connect to the instance, ALLOW_DATA_API or DISALLOW_DATA_API. Leave null to keep the provider default, which disallows it.
+        varType: string
       - name: pricing_plan
         description: The pricing plan for the Cloud SQL instance.
         varType: string
@@ -664,6 +667,7 @@ spec:
                             transaction_log_retention_days: number
                       collation: string
                       connector_enforcement: string
+                      data_api_access: string
                       data_cache_config:
                         - list
                         - - object
@@ -857,6 +861,7 @@ spec:
                         transaction_log_retention_days: number
                   collation: string
                   connector_enforcement: string
+                  data_api_access: string
                   data_cache_config:
                     - list
                     - - object
