@@ -126,6 +126,7 @@ module "pg" {
 | connector\_enforcement | Enforce that clients use the connector library | `bool` | `false` | no |
 | create\_kms\_key\_handle | KeyHandles cannot be deleted from Google Cloud Platform. Destroying a Terraform-managed KeyHandle will remove it from state but will not delete the resource from the project. Set this to false if key handle already exists | `bool` | `true` | no |
 | create\_timeout | The optional timout that is applied to limit long database creates. | `string` | `"30m"` | no |
+| data\_api\_access | Whether the Cloud SQL Data API (ExecuteSql) can connect to the instance, ALLOW_DATA_API or DISALLOW_DATA_API. Leave null to keep the provider default, which disallows it. | `string` | `null` | no |
 | data\_cache\_enabled | Whether data cache is enabled for the instance. Defaults to false. Feature is only available for ENTERPRISE\_PLUS tier and supported database\_versions | `bool` | `false` | no |
 | data\_disk\_provisioned\_iops | Provisioned number of I/O operations per second for the data disk. Only used for HYPERDISK\_BALANCED. | `number` | `null` | no |
 | data\_disk\_provisioned\_throughput | Provisioned throughput measured in MiB per second for the data disk. Only used for HYPERDISK\_BALANCED. | `number` | `null` | no |
