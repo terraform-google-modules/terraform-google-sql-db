@@ -354,6 +354,7 @@ variable "retain_backups_on_delete" {
 variable "insights_config" {
   description = "The insights_config settings for the database."
   type = object({
+    query_insights_enabled          = optional(bool, true)
     enhanced_query_insights_enabled = bool
     query_plans_per_minute          = number
     query_string_length             = number

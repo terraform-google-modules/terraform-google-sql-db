@@ -313,6 +313,7 @@ spec:
         description: The insights_config settings for the database.
         varType: |-
           object({
+              query_insights_enabled          = optional(bool, true)
               query_plans_per_minute  = optional(number, 5)
               query_string_length     = optional(number, 1024)
               record_application_tags = optional(bool, false)
