@@ -388,6 +388,7 @@ variable "enable_dataplex_integration" {
 variable "insights_config" {
   description = "The insights_config settings for the database."
   type = object({
+    query_insights_enabled          = optional(bool, true)
     enhanced_query_insights_enabled = optional(bool, false)
     query_plans_per_minute          = optional(number, 5)
     query_string_length             = optional(number, 1024)
