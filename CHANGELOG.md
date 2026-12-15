@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this
 project adheres to [Semantic Versioning](http://semver.org/).
 
+## [29.0.0](https://github.com/terraform-google-modules/terraform-google-sql-db/compare/v28.4.0...v29.0.0) (2026-12-15)
+
+
+### ⚠ BREAKING CHANGES
+
+* allow turning query insights off with insights_config.query_insights_enabled ([#891](https://github.com/terraform-google-modules/terraform-google-sql-db/issues/891))
+
+### Features
+
+* add data_api_access setting for Cloud SQL Data API ([#848](https://github.com/terraform-google-modules/terraform-google-sql-db/issues/848)) ([61f282a](https://github.com/terraform-google-modules/terraform-google-sql-db/commit/61f282a3f1a3e1db58ccb99e478c1750965e7c04))
+* allow turning query insights off with insights_config.query_insights_enabled ([#891](https://github.com/terraform-google-modules/terraform-google-sql-db/issues/891)) ([f912318](https://github.com/terraform-google-modules/terraform-google-sql-db/commit/f91231862cea1a89a8fc342166a47b35f969e469))
+
 ## [28.4.0](https://github.com/terraform-google-modules/terraform-google-sql-db/compare/v28.3.1...v28.4.0) (2026-11-19)
 
 
