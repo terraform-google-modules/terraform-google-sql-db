@@ -303,11 +303,12 @@ variable "read_replicas" {
       value = string
     }))
     insights_config = optional(object({
-      enhanced_query_insights_enabled = bool
-      query_plans_per_minute          = number
-      query_string_length             = number
-      record_application_tags         = bool
-      record_client_address           = bool
+      query_insights_enabled          = optional(bool, true)
+      enhanced_query_insights_enabled = optional(bool, false)
+      query_plans_per_minute          = optional(number, 5)
+      query_string_length             = optional(number, 1024)
+      record_application_tags         = optional(bool, false)
+      record_client_address           = optional(bool, false)
     }))
     ip_configuration = object({
       authorized_networks = list(map(string))
@@ -447,11 +448,12 @@ variable "enforce_new_sql_network_architecture" {
 variable "insights_config" {
   description = "The insights_config settings for the database."
   type = object({
-    enhanced_query_insights_enabled = bool
-    query_plans_per_minute          = number
-    query_string_length             = number
-    record_application_tags         = bool
-    record_client_address           = bool
+    query_insights_enabled          = optional(bool, true)
+    enhanced_query_insights_enabled = optional(bool, false)
+    query_plans_per_minute          = optional(number, 5)
+    query_string_length             = optional(number, 1024)
+    record_application_tags         = optional(bool, false)
+    record_client_address           = optional(bool, false)
   })
   default = null
 }
